@@ -1,0 +1,5 @@
+{
+  "name": "DOOZETIME Billing",
+  "description": "A dark-themed, robust rental billing management system for gaming centers with local storage persistence.",
+  "requestFramePermissions": []
+}
